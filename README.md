@@ -35,7 +35,6 @@ It helps in understanding revenue trends, product performance, and customer patt
 
 * `blinkit-dashboard.pbix` → Power BI file
 * `assets/dashboard.png` → Dashboard preview
-* `data/` → Dataset (if included)
 
 ---
 
